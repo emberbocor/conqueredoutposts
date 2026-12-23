@@ -81,6 +81,7 @@ The world opens normally and every outpost spawns pillagers again, as in vanilla
 
 - **Patrols and raids** are not changed. Pillager patrols still spawn around the world, and raids work as usual.
 - **Outposts from other mods or datapacks** can be made claimable by adding their structure id to `structures`, as long as they spawn their mobs through a structure spawn override, like the vanilla outpost does. Structures that spawn their mobs in another way (mob spawners, their own spawning code) are not affected by a claim.
+- **Nether fortresses** (`minecraft:fortress`) can be added to `structures`, but a claim only works there in part: on nether bricks, vanilla uses its own fortress mob list, so blazes, wither skeletons and the other fortress mobs still spawn on them. On other blocks inside the fortress, only the normal mobs of the biome spawn.
 - Mods that replace the world generator with their own spawning code, or that change how structure spawns are chosen, may bypass the claim.
 - Protection mods that undo a banner placement right after it happens: the outpost may show "Outpost claimed" and then "Outpost lost" at once; the end result is correct (not claimed).
 
